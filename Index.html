@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shay Studio Co</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+     <header>
+      <h1>Shay Studio Co.</h1>
+      <nav>
+        <a href="Index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Welcome to Shay Studio Co.</h2>
+      <p>Find the best books, stationary, and more!</p>
+      <button onclick="shopNow()">Shop Now</button>
+    </section>
+
+    <Section class="section">
+      <h2>Shop by Category</h2>
+      <div class="categories">
+        <div class="card">
+          <img src="" alt="Notebooks">
+          <h3>Notebooks</h3>
+        </div>
+         <div class="card">
+          <img src="" alt="Stationary">
+          <h3>Stationary</h3>
+        </div>
+      </div>
+    </Section>
+
+    <section class="section">
+      <h2>Featured Products</h2>
+      <div class="Products">
+        <div class="card">
+          <img src="" alt="Product 1">
+          <h3>Animal Coloring Book</h3>
+          <p>$150</p>
+          <button onclick="addToCart('Animal Coloring Book', 150)">Add to Cart</button>
+        </div>
+        <div class="card">
+          <img src="" alt="Product 2">
+          <h3>Notebook</h3>
+          <p>$80</p>
+          <button onclick="addToCart"></button>
+           <button onclick="addToCart('Notebook', 80)">Add to Cart</button>
+        </div>
+         <div class="card">
+          <img src="" alt="Product 3">
+          <h3>Sticky Notes Set</h3>
+          <p>$60</p>
+          <button onclick="addToCart"></button>
+           <button onclick="addToCart('Sticky Notes Set', 60)">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 My Shop. All rights reserved.</p>
+      <p>Follow us on Facebook | Instagram | Tiktok</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
